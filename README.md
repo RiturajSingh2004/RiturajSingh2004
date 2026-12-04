@@ -1,30 +1,162 @@
-## 📄 Resume
-<p align="center">
-  <a href="https://drive.google.com/file/d/1PfgJGUPkIDenDdGaXz5hBi3_yRbP921J/view">
-    <img
-      src="assets/resume-preview.png"
-      alt="Resume Preview"
-      width="750">
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+  <img alt="Rituraj Singh — AI Systems, Distributed Computing & Cloud Infrastructure Engineer" src="assets/hero-dark.svg" width="100%" />
+</picture>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-VS_Code_Workbench-0078D4?style=flat-square&logo=visualstudiocode&logoColor=white)](https://riturajsingh2004.vercel.app)
+[![Resume 1-Page](https://img.shields.io/badge/Resume-1--Page_PDF-16A34A?style=flat-square&logo=adobeacrobatreader&logoColor=white)](./assets/RiturajSingh_resume_1pg.pdf)
+[![CV 2-Page](https://img.shields.io/badge/Full_CV-2--Page_PDF-0F766E?style=flat-square&logo=readthedocs&logoColor=white)](./assets/RiturajSingh_resume_2pg.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-riturajsingh2004-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/riturajsingh2004)
+[![X](https://img.shields.io/badge/X-@ritur4jsingh-111111?style=flat-square&logo=x&logoColor=white)](https://x.com/ritur4jsingh)
+[![Email](https://img.shields.io/badge/Email-ritturaj2004%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ritturaj2004@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=RiturajSingh2004&label=Views&color=30363d&style=flat-square)
+
+</div>
+
+---
+
+### `whoami` — Systems, AI Infrastructure & Cloud Engineering
+
+I engineer **low-latency LLM serving systems**, **governed agentic MCP infrastructure**, **fault-tolerant distributed backends**, and **cloud-native ML platforms**—working across **Go, C++, CUDA, Python, PyTorch, and GCP**.
+
+- **Experience:** **AI/ML & LLM Intern @ Spaceborn** — built a `150 req/s` (`p95 95 ms`) FastAPI LLM service + Q-LoRA fine-tuning pipeline, cut invalid structured outputs by **72%** across `3,200` prompts, and shipped 4D temporal `A*` / `D* Lite` multi-drone path planning.
+- **Open Source:** **Google Summer of Code 2025 (`OpenCV` Submission)** — authored OpenCV DNN's first native C++/CUDA/SIMD LLM tokenizer (`4–5×` vs. Hugging Face); active contributor across the MCP & GCP ecosystems ([`awesome-mcp-servers` PR #20974](https://github.com/punkpeye/awesome-mcp-servers/pull/20974), [`GoogleCloudPlatform/generative-ai` #3230](https://github.com/GoogleCloudPlatform/generative-ai/issues/3230)).
+- **Education & Research:** Dual-degree undergraduate in **B.E. CSE (AI)** at **DSATM, Bangalore** (`CGPA 8.9`) & **B.S. Data Science** at **IIT Madras** · Published author at **ICST 2026** (`Ref: SCRS/ICST 2026/PC/263`).
+
+<details>
+<summary><b>📄 Preview & Download Latest Resume (1-Page Resume & 2-Page Full CV)</b></summary>
+<br/>
+<div align="center">
+  <p>
+    <a href="./assets/RiturajSingh_resume_1pg.pdf"><b>⬇ Open 1-Page Resume (PDF)</b></a>
+    &nbsp;·&nbsp;
+    <a href="./assets/RiturajSingh_resume_2pg.pdf"><b>⬇ Open 2-Page Full CV (PDF)</b></a>
+  </p>
+  <a href="./assets/RiturajSingh_resume_1pg.pdf">
+    <img src="assets/resume-preview.png" alt="Rituraj Singh 1-Page Resume Preview" width="760" />
   </a>
-</p>
+</div>
+</details>
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1ytAkmTAARJ12zzWm7ZgZ8aP4oorGO76u/view">
-    <strong>📄 View Full Resume (PDF)</strong>
+---
+
+## Flagship Systems & Recent Engineering Works
+
+### I. LLM Inference, Distributed Serving & Native Systems
+
+<div align="center">
+  <a href="https://github.com/RiturajSingh2004/mini-vllm">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/mini-vllm-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/mini-vllm-light.svg" />
+      <img alt="mini-vllm" src="assets/cards/mini-vllm-dark.svg" width="49%" />
+    </picture>
   </a>
-</p>
+  <a href="https://github.com/RiturajSingh2004/Prefix-Aware-AI-Gateway">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/prefix-aware-ai-gateway-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/prefix-aware-ai-gateway-light.svg" />
+      <img alt="Prefix-Aware-AI-Gateway" src="assets/cards/prefix-aware-ai-gateway-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <br/>
+  <a href="https://github.com/RiturajSingh2004/Raft-KV">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/raft-kv-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/raft-kv-light.svg" />
+      <img alt="Raft-KV" src="assets/cards/raft-kv-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/RiturajSingh2004/opencv-llm-tokenizer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/opencv-llm-tokenizer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/opencv-llm-tokenizer-light.svg" />
+      <img alt="opencv-llm-tokenizer" src="assets/cards/opencv-llm-tokenizer-dark.svg" width="49%" />
+    </picture>
+  </a>
+</div>
 
-<p align="center"><img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="480"></p>
-<h1 align="center"> <img src="https://user-images.githubusercontent.com/74038190/226190894-18e959ba-d458-4a94-ac44-790190f2a947.gif" width="275"><br>Hi , I'm Rituraj Singh <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7bb1e704-6026-48f9-8435-2f4d40101348" width="50"></h1>
-<p align="center">
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=AI+Engineer+and+Developer;Data+Scientist;AI%20|%20ML%20|%20DS%20|%20CyS%20|Enthusiast;Always%20learning%20new%20things&center=true&width=500&height=50&font=georgia&color=0077FF"></a>
-</p>
-<hr/>
-<h4 align="center"><p>Hello folks, I'm Rituraj, a Dual Degree Bachelor's Student in<br> <ins>B.S. in Data Science & Application at IIT,Madras</ins> and <ins>B.E. in Computer Science and Engineering with Artificial Intelligence at DSI</ins>.</p><p>Driven Software Engineering professional specializing in AI, with expertise in Computer Vision, NLP, LLMs, VLMs, and Neural Networks, plus a keen interest in Cybersecurity. Passionate about building and deploying AI models, optimizing workflows, and advancing intelligent automation. Enthusiastic about coding, designing, and innovating while tackling new challenges and continuously learning. Open to collaboration, research opportunities, and creating impactful solutions to solve complex problems.</p></h4>
-<br>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=RiturajSingh2004&label=Rituraj%20Singh's%20Profile%20Views%20&color=dc143c&style=plastic" alt="RiturajSingh2004" /> </p>
+### II. Governed MCP Agents, Production RAG, Security & Compliance
 
-<strong>Today's developer quotes</strong>
+<div align="center">
+  <a href="https://github.com/RiturajSingh2004/arth-semlayer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/arth-semlayer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/arth-semlayer-light.svg" />
+      <img alt="arth-semlayer" src="assets/cards/arth-semlayer-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/RiturajSingh2004/CogInfera">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/coginfera-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/coginfera-light.svg" />
+      <img alt="CogInfera v2" src="assets/cards/coginfera-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <br/>
+  <a href="https://github.com/RiturajSingh2004/AgentRedTeam">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/agent-red-team-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/agent-red-team-light.svg" />
+      <img alt="AgentRedTeam" src="assets/cards/agent-red-team-dark.svg" width="49%" />
+    </picture>
+  </a>
+  <a href="https://github.com/RiturajSingh2004/laws-n-lookups">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cards/laws-n-lookups-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/cards/laws-n-lookups-light.svg" />
+      <img alt="laws-n-lookups" src="assets/cards/laws-n-lookups-dark.svg" width="49%" />
+    </picture>
+  </a>
+</div>
+
+### III. Additional Cloud, Systems & Applied AI Repositories
+
+| Project | Domain & Stack | Engineering Highlights |
+| :--- | :--- | :--- |
+| **[`gcp-llm-api`](https://github.com/RiturajSingh2004/gcp-llm-api)** *(+ GCP Cloud Suite)* | `Cloud Run` · `BigQuery` · `Firestore` · `Terraform` · `OPA` | Guarded Gemini FastAPI + BigQuery `sqlglot` AST NL-to-SQL + Pub/Sub/Firestore RAG + WIF/OPA CI/CD (`84` free-tier & `105` total passing tests). |
+| **[`Embedding-aware-api`](https://github.com/RiturajSingh2004/Embedding-aware-api)** & **[`SemStatelite`](https://github.com/RiturajSingh2004/SemStatelite)** | `Python` · `SQLite` · `Embeddings` · `NLI` | **SemState**: append-only event-sourced semantic state with a 4-stage diff cascade (`L0→L3`), pinned constraints & lineage-tracked budgeted context. |
+| **[`skills`](https://github.com/RiturajSingh2004/skills)** | `Python` · `SKILL.md` · `Antigravity / Claude / Codex` | Modular multi-agent skills catalog including a programmatic 300-DPI Python system architecture diagram engine across 4 canonical styles. |
+| **[`my_custom_op`](https://github.com/RiturajSingh2004/my_custom_op)** | `C++` · `PyTorch ATen` · `Pybind11` | Custom zero-overhead C++ tensor operator exposed cleanly to Python autograd pipelines via `pybind11` and PyTorch C++ extensions. |
+| **[`DeepSeq`](https://github.com/RiturajSingh2004/DeepSeq)** | `Python` · `PyTorch` · `AlphaFold` · `BioML` | Deep-learning structural & functional protein analysis suite for domain boundary prediction and sequence annotation. |
+| **[`ZeroDay-SentinalAI`](https://github.com/RiturajSingh2004/ZeroDay-SentinalAI)** & **[`CounterAct-Mitigation`](https://github.com/RiturajSingh2004/CounterAct-Mitigation)** | `Python` · `Anomaly ML` · `Browser Security` | Behavioral baseline threat detection for unknown exploit patterns + real-time web authenticity mitigation extension. |
+| **[`FinChain-Intelligence-Network`](https://github.com/RiturajSingh2004/FinChain-Intelligence-Network)** & **[`SenticWaveX`](https://github.com/RiturajSingh2004/SenticWaveX)** | `Multi-Agent AI` · `WavLM` · `PyTorch` | Coordinated financial/on-chain ML intelligence network + real-time speech emotion recognition powered by WavLM. |
+
+---
+
+## Technical Stack
+
+<div align="center">
+
+**Systems, Languages & Backend**
+
+[![Systems & Backend](https://skillicons.dev/icons?i=go,cpp,c,rust,py,java,ts,js,fastapi,postgres,redis,sqlite,mongodb,kafka&perline=14)](https://github.com/RiturajSingh2004)
+
+**AI Infrastructure, Cloud & DevOps**
+
+[![AI & Cloud](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,gcp,aws,docker,kubernetes,terraform,githubactions,prometheus,grafana,linux,git,vscode&perline=14)](https://github.com/RiturajSingh2004)
+
+</div>
+
+---
+
+## GitHub Activity & Telemetry
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RiturajSingh2004&theme=github_dark" height="165" alt="GitHub Contribution Overview" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=RiturajSingh2004&theme=github-dark-blue&hide_border=false&border_radius=8" height="155" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RiturajSingh2004&theme=github_dark" height="155" alt="Repos per Language" />
+</div>
+
+---
+
+## Developer Quotes
 
 > **"He conquers all who conquers self."**
 >
@@ -32,7 +164,7 @@
 
 <details>
 <summary><b>Show next quote</b></summary>
-<br>
+<br/>
 
 > **"Where tireless striving stretches its arms towards perfection;"**
 >
@@ -40,7 +172,7 @@
 
 <details>
 <summary><b>Show next quote</b></summary>
-<br>
+<br/>
 
 > **"To strive, to seek, to find, and not to yield."**
 >
@@ -48,7 +180,7 @@
 
 <details>
 <summary><b>Show next quote</b></summary>
-<br>
+<br/>
 
 > **"The old that is strong does not wither,  
 > Deep roots are not reached by the frost."**
@@ -57,7 +189,7 @@
 
 <details>
 <summary><b>Show next quote</b></summary>
-<br>
+<br/>
 
 > **"If you can keep your head when all about you  
 > Are losing theirs and blaming it on you."**
@@ -66,7 +198,7 @@
 
 <details>
 <summary><b>Show final quote</b></summary>
-<br>
+<br/>
 
 > **"I am the master of my fate:  
 > I am the captain of my soul."**
@@ -78,51 +210,11 @@
 </details>
 </details>
 </details>
-<br>
 
-## 🛠️ My Skills (+learning)
+<br/>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,python,julia,r,flask,tensorflow,pytorch,scikitlearn,opencv,html,css,tailwindcss,js,ts,react,vue,next,nodejs,mysql,sqlite,mongodb,fastapi,docker,terraform,grafana,gcp,vscode,anaconda,powershell,arduino,vercel,firebase,git,github,kali&perline=7" />
-  </a>
-</p>
-
-## 🔥 Github Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RiturajSingh2004&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=RiturajSingh2004&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-<div style="display:flex;justify-content:center; align-items:center">
-  
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RiturajSingh2004&theme=ayu_mirage&utcOffset=8"></img>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=RiturajSingh2004&theme=ayu_mirage"></img>
+  <img src="assets/yin-yang-cats.gif" alt="Yin-Yang Cats" width="380" />
+  <br/>
+  <sub><i>Balance between first-principles theory &amp; production systems engineering.</i></sub>
 </div>
-<br>
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RiturajSingh2004&theme=ayu_mirage"></img><br>
-<b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect whole experience or skill level.
-
-</div>
-<br>
-
-## Top Repositories
-
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=RiturajSingh2004&repo=YT-Summae-Synopsis&theme=swift)](https://github.com/RiturajSingh2004/YT-Summae-Synopsis)  [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=RiturajSingh2004&repo=CounterAct-Mitigation&theme=swift)](https://github.com/RiturajSingh2004/CounterAct-Mitigation) <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="200">[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=RiturajSingh2004&repo=opencv-llm-tokenizer&theme=swift)](https://github.com/RiturajSingh2004/opencv-llm-tokenizer)<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/8aa99f6c-267d-4977-9cd3-1a4c11675863" width="200">
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=RiturajSingh2004&repo=SenticWaveX&theme=swift)](https://github.com/RiturajSingh2004/SenticWaveX)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=RiturajSingh2004&repo=HVAC-Optimization-Sys&theme=swift)](https://github.com/RiturajSingh2004/HVAC-Optimization-Sys)
-
-## Let's Connect
-
-<p align="center"><a href="https://www.youtube.com/@RiturajSingh-ParadiseR"><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/63338029-e963-463a-88cb-c8f39c73e8d9" width="175" ></a><br>
-  <a href="https://drive.google.com/file/d/1PfgJGUPkIDenDdGaXz5hBi3_yRbP921J/view?usp=sharing/"><img src="https://cdn-icons-png.flaticon.com/64/909/909263.png" alt="Resume"/>&nbsp;</a>
-	<a href="mailto:ritturaj2004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail"alt="Gmail"/>&nbsp;</a>
-	<a href="https://github.com/RiturajSingh2004"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"/>&nbsp;</a>
-	<a href="https://linkedin.com/in/riturajsingh2004"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"/>&nbsp;</a>
-	<a href="https://instagram.com/riturajsingh.paradiser"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram"/></a>
-	
-</p>
-<br><br><br>
-<p align="center">
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/6357eb37-3a0e-4efe-b015-ce8b14e910d6" width="400"><br><img src="https://user-images.githubusercontent.com/74038190/216644507-4f06ea29-bf55-4356-aac0-d42751461a9d.gif" width="200"><br><p align="center">*It's necessary to read documentation guys*<br><br><br><img align="center" src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100"></p>
-</p>
-
-<!--img align="right" alt="Coding" width="450" src="https://camo.githubusercontent.com/6607041227d81f650340ff070cc2843518acad359b57e5bb054a9fb7127aa041/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f323634363432332f73637265656e73686f74732f353530373139362f636f6d70757465722e676966" data-canonical-src="https://cdn.dribbble.com/users/2646423/screenshots/5507196/computer.gif" style="max-width:100%;"/-->
