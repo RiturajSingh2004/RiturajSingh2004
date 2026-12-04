@@ -8,7 +8,6 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-VS_Code_Workbench-0078D4?style=flat-square&logo=visualstudiocode&logoColor=white)](https://riturajsingh2004.vercel.app)
 [![Resume 1-Page](https://img.shields.io/badge/Resume-1--Page_PDF-16A34A?style=flat-square&logo=adobeacrobatreader&logoColor=white)](./assets/RiturajSingh_resume_1pg.pdf)
 [![CV 2-Page](https://img.shields.io/badge/Full_CV-2--Page_PDF-0F766E?style=flat-square&logo=readthedocs&logoColor=white)](./assets/RiturajSingh_resume_2pg.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-riturajsingh2004-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/riturajsingh2004)
@@ -28,8 +27,8 @@ I engineer **low-latency LLM serving systems**, **governed agentic MCP infrastru
 - **Open Source:** **Google Summer of Code 2025 (`OpenCV` Submission)** — authored OpenCV DNN's first native C++/CUDA/SIMD LLM tokenizer (`4–5×` vs. Hugging Face); active contributor across the MCP & GCP ecosystems ([`awesome-mcp-servers` PR #20974](https://github.com/punkpeye/awesome-mcp-servers/pull/20974), [`GoogleCloudPlatform/generative-ai` #3230](https://github.com/GoogleCloudPlatform/generative-ai/issues/3230)).
 - **Education & Research:** Dual-degree undergraduate in **B.E. CSE (AI)** at **DSATM, Bangalore** (`CGPA 8.9`) & **B.S. Data Science** at **IIT Madras** · Published author at **ICST 2026** (`Ref: SCRS/ICST 2026/PC/263`).
 
-<details>
-<summary><b>📄 Preview & Download Latest Resume (1-Page Resume & 2-Page Full CV)</b></summary>
+<details open>
+<summary><b>📄 Resume Preview (Click to Collapse · Download 1-Page Resume or 2-Page Full CV)</b></summary>
 <br/>
 <div align="center">
   <p>
@@ -54,14 +53,14 @@ I engineer **low-latency LLM serving systems**, **governed agentic MCP infrastru
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/mini-vllm-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/mini-vllm-light.svg" />
-      <img alt="mini-vllm" src="assets/cards/mini-vllm-dark.svg" width="49%" />
+      <img alt="mini-vllm" src="assets/cards/mini-vllm-dark.svg" width="410" />
     </picture>
   </a>
   <a href="https://github.com/RiturajSingh2004/Prefix-Aware-AI-Gateway">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/prefix-aware-ai-gateway-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/prefix-aware-ai-gateway-light.svg" />
-      <img alt="Prefix-Aware-AI-Gateway" src="assets/cards/prefix-aware-ai-gateway-dark.svg" width="49%" />
+      <img alt="Prefix-Aware-AI-Gateway" src="assets/cards/prefix-aware-ai-gateway-dark.svg" width="410" />
     </picture>
   </a>
   <br/>
@@ -69,14 +68,14 @@ I engineer **low-latency LLM serving systems**, **governed agentic MCP infrastru
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/raft-kv-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/raft-kv-light.svg" />
-      <img alt="Raft-KV" src="assets/cards/raft-kv-dark.svg" width="49%" />
+      <img alt="Raft-KV" src="assets/cards/raft-kv-dark.svg" width="410" />
     </picture>
   </a>
   <a href="https://github.com/RiturajSingh2004/opencv-llm-tokenizer">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/opencv-llm-tokenizer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/opencv-llm-tokenizer-light.svg" />
-      <img alt="opencv-llm-tokenizer" src="assets/cards/opencv-llm-tokenizer-dark.svg" width="49%" />
+      <img alt="opencv-llm-tokenizer" src="assets/cards/opencv-llm-tokenizer-dark.svg" width="410" />
     </picture>
   </a>
 </div>
@@ -88,14 +87,14 @@ I engineer **low-latency LLM serving systems**, **governed agentic MCP infrastru
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/arth-semlayer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/arth-semlayer-light.svg" />
-      <img alt="arth-semlayer" src="assets/cards/arth-semlayer-dark.svg" width="49%" />
+      <img alt="arth-semlayer" src="assets/cards/arth-semlayer-dark.svg" width="410" />
     </picture>
   </a>
   <a href="https://github.com/RiturajSingh2004/CogInfera">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/coginfera-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/coginfera-light.svg" />
-      <img alt="CogInfera v2" src="assets/cards/coginfera-dark.svg" width="49%" />
+      <img alt="CogInfera v2" src="assets/cards/coginfera-dark.svg" width="410" />
     </picture>
   </a>
   <br/>
@@ -103,14 +102,14 @@ I engineer **low-latency LLM serving systems**, **governed agentic MCP infrastru
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/agent-red-team-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/agent-red-team-light.svg" />
-      <img alt="AgentRedTeam" src="assets/cards/agent-red-team-dark.svg" width="49%" />
+      <img alt="AgentRedTeam" src="assets/cards/agent-red-team-dark.svg" width="410" />
     </picture>
   </a>
   <a href="https://github.com/RiturajSingh2004/laws-n-lookups">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/cards/laws-n-lookups-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/cards/laws-n-lookups-light.svg" />
-      <img alt="laws-n-lookups" src="assets/cards/laws-n-lookups-dark.svg" width="49%" />
+      <img alt="laws-n-lookups" src="assets/cards/laws-n-lookups-dark.svg" width="410" />
     </picture>
   </a>
 </div>
